@@ -1,0 +1,6 @@
+{
+  "name": "Aurum & Blade — Bespoke Barbershop & Grooming House",
+  "description": "Architectural haircuts, traditional hot-towel straight-razor shaves, and small-batch botanical apothecary in SoHo, New York.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
